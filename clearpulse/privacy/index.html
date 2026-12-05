@@ -45,7 +45,7 @@
 <main class="wrap doc">
 <section id="en">
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective from 3 December 2026.</p>
+  <p class="meta">Effective from 5 December 2026. Last change: the phone test and the PDF report.</p>
   <p>This policy covers <b>ClearPulse – Phone Cleaner</b> (app ID <code>com.clearpulse.cleaner</code>), a storage cleaner and file manager for Android phones. In this policy, “we” means the developer of ClearPulse, as named on its Google Play page. Contact: <a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a>.</p>
 
   <h3>In short</h3>
@@ -62,10 +62,13 @@
       <tr><td>Installed apps: name and size and, only if you grant Usage access, when you last used each one</td><td>Read on the device when you open the app list</td><td>Nowhere</td></tr>
       <tr><td>Battery history: battery level and whether the phone was charging, recorded about every 15 minutes</td><td>In the app’s private database, for the last 7 days</td><td>Nowhere. You can turn it off in <i>Settings → Record battery history</i></td></tr>
       <tr><td>Phone information: model, Android version and security patch, chipset, memory, screen, camera resolution, storage, battery health and temperature</td><td>Shown on the screen, not saved</td><td>Nowhere, unless you copy or share it yourself</td></tr>
+      <tr><td>Phone test results: your answers (works / problem), measured speeds, the number of touch points, the processor slowdown and battery temperature during the heat test</td><td>Only in the app’s storage on the device</td><td>Nowhere – they go into the PDF report only when you create it</td></tr>
+      <tr><td>PDF report: phone model, Android version, hardware, battery, security status and test results – no files, names or accounts</td><td>Created on the device when you tap <i>PDF report</i></td><td>Only where you share or save it yourself</td></tr>
+      <tr><td>Temporary files of the storage speed, card speed and real card capacity tests</td><td>In the app’s own folder on that storage (<code>Android/data/com.clearpulse.cleaner</code>)</td><td>Nowhere – deleted when the test ends. Your own files are only read, never changed</td></tr>
       <tr><td>Settings and Pro status (whether you bought Pro, and which option)</td><td>Only in the app’s storage on the device</td><td>Nowhere – the purchase itself is processed and stored by Google Play</td></tr>
     </tbody>
   </table>
-  <p>When you share a file or the phone information, Android shows its share menu and the content goes only to the app you pick there. The app does not use your location, contacts, camera or microphone; it only reads the camera’s technical specifications to show them. App data is not included in your Google account backup (<code>allowBackup=false</code>).</p>
+  <p>When you share a file or the phone information, Android shows its share menu and the content goes only to the app you pick there. During the fingerprint or face test, Android shows its own window and tells the app only whether recognition succeeded – the app never receives your fingerprint or face. The app does not use your location, contacts, camera or microphone; it only reads the camera’s technical specifications and can turn on the flashlight during the flashlight test. App data is not included in your Google account backup (<code>allowBackup=false</code>).</p>
 
   <h3>Permissions</h3>
   <ul>
@@ -74,6 +77,9 @@
     <li><b>Query installed apps</b> – to list your apps and to check whether an installer (APK) or a leftover folder belongs to an app that is still installed.</li>
     <li><b>Request uninstall</b> – to uninstall apps you choose; Android always asks you to confirm.</li>
     <li><b>Notifications</b> (optional) – to tell you what an automatic scan found, if you turn on <i>Scan in the background</i>.</li>
+    <li><b>Vibration</b> – for the vibration test.</li>
+    <li><b>Biometrics</b> – for the fingerprint or face test in the system window; the app only learns whether it worked.</li>
+    <li><b>Audio settings</b> – to play the earpiece test through the earpiece and briefly raise the volume, which is then restored.</li>
   </ul>
 
   <h3>Purchases (Pro)</h3>
@@ -86,6 +92,7 @@
   <h3>Deleting your data</h3>
   <ul>
     <li><b>Files in the Trash:</b> open <i>Trash → Empty Trash</i>, or delete single items there.</li>
+    <li><b>Test results:</b> tap <i>Clear results</i> on the <i>Phone test</i> screen.</li>
     <li><b>Battery history:</b> turning off <i>Settings → Record battery history</i> stops recording; clearing the app data (below) deletes what was already recorded.</li>
     <li><b>All data:</b> uninstall the app – this also deletes the Trash folder with any files still in it – or go to <i>Android Settings → Apps → ClearPulse → Storage → Clear data</i>.</li>
   </ul>
@@ -100,7 +107,7 @@
 
 <section id="pl" lang="pl">
   <h2>Polityka prywatności</h2>
-  <p class="meta">Obowiązuje od 3 grudnia 2026 r.</p>
+  <p class="meta">Obowiązuje od 5 grudnia 2026 r. Ostatnia zmiana: test telefonu i raport PDF.</p>
   <p>Ta polityka dotyczy aplikacji <b>ClearPulse – Phone Cleaner</b> (identyfikator <code>com.clearpulse.cleaner</code>) – czyścika pamięci i menedżera plików na telefony z Androidem. „My” oznacza w niej twórcę ClearPulse, wskazanego na stronie aplikacji w Google Play. Kontakt: <a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a>.</p>
 
   <h3>W skrócie</h3>
@@ -117,10 +124,13 @@
       <tr><td>Zainstalowane aplikacje: nazwa i rozmiar oraz – tylko jeśli udzielisz dostępu do danych o użyciu – kiedy ostatnio używałeś każdej z nich</td><td>Odczytywane na urządzeniu przy otwieraniu listy aplikacji</td><td>Nigdzie</td></tr>
       <tr><td>Historia baterii: poziom naładowania i informacja, czy telefon się ładował, zapisywane mniej więcej co 15 minut</td><td>W prywatnej bazie danych aplikacji, z ostatnich 7 dni</td><td>Nigdzie. Możesz to wyłączyć w <i>Ustawienia → Zapisuj historię baterii</i></td></tr>
       <tr><td>Informacje o telefonie: model, wersja Androida i poprawki zabezpieczeń, procesor, pamięć, ekran, rozdzielczość aparatów, pamięć masowa, stan i temperatura baterii</td><td>Wyświetlane na ekranie, niezapisywane</td><td>Nigdzie, chyba że sam je skopiujesz lub udostępnisz</td></tr>
+      <tr><td>Wyniki testu telefonu: Twoje odpowiedzi (działa / problem), zmierzone szybkości, liczba punktów dotyku, spowolnienie procesora i temperatura baterii w teście nagrzewania</td><td>Tylko w pamięci aplikacji na urządzeniu</td><td>Nigdzie – trafiają do raportu PDF tylko wtedy, gdy go utworzysz</td></tr>
+      <tr><td>Raport PDF: model telefonu, wersja Androida, podzespoły, bateria, stan zabezpieczeń i wyniki testów – bez plików, nazw i kont</td><td>Tworzony na urządzeniu po naciśnięciu <i>Raport PDF</i></td><td>Tylko tam, gdzie sam go udostępnisz lub zapiszesz</td></tr>
+      <tr><td>Pliki tymczasowe testów szybkości pamięci, szybkości karty i prawdziwej pojemności karty</td><td>W folderze aplikacji w tej pamięci (<code>Android/data/com.clearpulse.cleaner</code>)</td><td>Nigdzie – usuwane po zakończeniu testu. Twoje pliki są tylko odczytywane, nigdy zmieniane</td></tr>
       <tr><td>Ustawienia i status Pro (czy kupiłeś Pro i który wariant)</td><td>Tylko w pamięci aplikacji na urządzeniu</td><td>Nigdzie – sam zakup obsługuje i przechowuje Google Play</td></tr>
     </tbody>
   </table>
-  <p>Gdy udostępniasz plik lub informacje o telefonie, Android pokazuje swoje menu udostępniania, a treść trafia tylko do aplikacji, którą tam wybierzesz. Aplikacja nie korzysta z lokalizacji, kontaktów, aparatu ani mikrofonu – odczytuje jedynie parametry techniczne aparatów, żeby je wyświetlić. Dane aplikacji nie trafiają do kopii zapasowej konta Google (<code>allowBackup=false</code>).</p>
+  <p>Gdy udostępniasz plik lub informacje o telefonie, Android pokazuje swoje menu udostępniania, a treść trafia tylko do aplikacji, którą tam wybierzesz. Podczas testu odcisku palca lub twarzy Android pokazuje własne okno i przekazuje aplikacji wyłącznie informację, czy rozpoznanie się udało – aplikacja nigdy nie otrzymuje odcisku ani obrazu twarzy. Aplikacja nie korzysta z lokalizacji, kontaktów, aparatu ani mikrofonu – odczytuje jedynie parametry techniczne aparatów i może włączyć latarkę w teście latarki. Dane aplikacji nie trafiają do kopii zapasowej konta Google (<code>allowBackup=false</code>).</p>
 
   <h3>Uprawnienia</h3>
   <ul>
@@ -129,6 +139,9 @@
     <li><b>Lista zainstalowanych aplikacji</b> – do wyświetlenia Twoich aplikacji i sprawdzenia, czy instalator (APK) lub pozostawiony folder należy do aplikacji, która wciąż jest zainstalowana.</li>
     <li><b>Prośba o odinstalowanie</b> – do odinstalowania wybranych przez Ciebie aplikacji; Android zawsze prosi o potwierdzenie.</li>
     <li><b>Powiadomienia</b> (opcjonalnie) – żeby poinformować Cię o wyniku automatycznego skanowania, jeśli włączysz <i>Skanuj w tle</i>.</li>
+    <li><b>Wibracje</b> – do testu wibracji.</li>
+    <li><b>Biometria</b> – do testu odcisku palca lub twarzy w oknie systemu; aplikacja dowiaduje się tylko, czy się udało.</li>
+    <li><b>Ustawienia dźwięku</b> – do odtworzenia testu przez głośnik do rozmów i chwilowego zwiększenia głośności, która potem wraca do poprzedniej.</li>
   </ul>
 
   <h3>Zakupy (Pro)</h3>
@@ -141,6 +154,7 @@
   <h3>Usuwanie danych</h3>
   <ul>
     <li><b>Pliki w Koszu:</b> otwórz <i>Kosz → Opróżnij Kosz</i> albo usuń tam pojedyncze elementy.</li>
+    <li><b>Wyniki testów:</b> naciśnij <i>Wyczyść wyniki</i> na ekranie <i>Test telefonu</i>.</li>
     <li><b>Historia baterii:</b> wyłączenie <i>Ustawienia → Zapisuj historię baterii</i> zatrzymuje zapisywanie; wyczyszczenie danych aplikacji (poniżej) usuwa to, co już zapisano.</li>
     <li><b>Wszystkie dane:</b> odinstaluj aplikację – usuwa to również folder Kosza z plikami, które jeszcze w nim są – albo wybierz <i>Ustawienia Androida → Aplikacje → ClearPulse → Pamięć → Wyczyść dane</i>.</li>
   </ul>
