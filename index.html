@@ -3,17 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Surf IPTV – player for your own M3U playlists and Xtream Codes API</title>
-<meta name="description" content="Surf IPTV is an ad-free media player for your own M3U playlists and Xtream Codes API on phones, tablets and Google TV / Android TV. No channels included.">
+<title>Surf IPTV – fast, ad-free player for your own M3U playlists and Xtream Codes API</title>
+<meta name="description" content="Surf IPTV is a fast, ad-free player for your own M3U playlists and Xtream Codes API on Google TV / Android TV, phones and tablets. Instant start, a clear TV guide and a built-in self-check. No channels included.">
+<meta name="theme-color" content="#0b1318">
+<link rel="canonical" href="https://surf-iptv.com/">
 <link rel="icon" href="img/icon-192.png">
-<link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surf-iptv.com/">
+<meta property="og:title" content="Surf IPTV – your own playlists, instant and ad-free">
+<meta property="og:description" content="A player for your own M3U playlists and Xtream Codes API on Google TV, phones and tablets. No channels included.">
+<meta property="og:image" content="https://surf-iptv.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="surf.css">
 </head>
 <body>
 <header>
   <div class="wrap">
     <a class="brand" href="./" aria-label="Surf IPTV home">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.8l4 3.7 4-3.7"/><rect x="2.5" y="6.5" width="19" height="14" rx="3"/><path d="M10 10.3v6.4l5.2-3.2z" fill="currentColor" stroke="none"/></svg>
-      <b>SURF IPTV</b>
+      <svg viewBox="2 5 28 22" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 18.5C7.5 13 11.5 10.5 16 12.5S23.5 12 28 8.5" stroke="#14b8a6" stroke-width="2.8"/><path d="M4 23.5C8 19 12 17 16.5 18.8S24 18.5 28 15" stroke="#b4fff1" stroke-width="2.2"/><circle cx="24.5" cy="9" r="2" fill="#f59e0b"/></svg>
+      <b>Surf <span>IPTV</span></b>
     </a>
     <nav>
       <a class="opt" href="#features">Features</a>
@@ -28,17 +37,17 @@
   <div class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">Phone · Tablet · Google TV</p>
-        <h1>Quick, ad-free<br>and easy to read</h1>
-        <p class="lead">A player for your own M3U playlists and Xtream Codes API: channels start quickly, there are no ads of any kind – not even in the free version – and the TV guide is clear on the big screen. Touch controls on your phone, full remote control on your TV – one app for both.</p>
+        <p class="eyebrow">Google TV · Phone · Tablet</p>
+        <h1>Your playlists.<br><em>Instant</em>, ad&#8209;free TV.</h1>
+        <p class="lead">Surf IPTV plays your own M3U playlists and Xtream Codes API in one clean place. Channels, movies and series open right away from your last session, the TV guide is easy to read from the sofa, and there are no ads of any kind – not even in the free version.</p>
         <div class="cta">
-          <span class="badge">Coming soon to Google Play</span>
-          <span class="note">Free to download · Premium yearly or once for life</span>
+          <span class="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17l14-8.5z"/></svg>Coming soon to Google Play</span>
+          <span class="note">Free to download · Premium free for 7 days</span>
         </div>
       </div>
       <div class="shots">
-        <img class="tv" src="img/tv-guide.webp" width="1280" height="720" alt="Surf IPTV on a TV: TV guide grid with channels, programs and the current time">
-        <img class="phone" src="img/phone-watching.webp" width="540" height="960" alt="Surf IPTV on a phone: video on top, program guide below">
+        <img class="tv" src="img/tv-live.webp" width="1280" height="720" alt="Surf IPTV on a TV: channel list with a live preview, what's on now and what's next">
+        <img class="phone" src="img/phone-home.webp" width="540" height="960" alt="Surf IPTV on a phone: Home screen with Continue watching, Recently watched and favourite channels">
       </div>
     </div>
   </div>
@@ -49,106 +58,140 @@
 
   <section id="features">
     <div class="wrap">
-      <h2>Free: live TV from your sources</h2>
-      <p class="sub">Everything you need to watch the streams you already have, with no ads of any kind.</p>
+      <div class="feature">
+        <div>
+          <span class="tag free">New in 2.0</span>
+          <h2>A new interface, made for the big screen</h2>
+          <p class="sub">Surf IPTV 2.0 is redesigned from the ground up: large, clear type, one menu on the left and every screen fully controlled with the remote.</p>
+          <ul class="ticks">
+            <li><b>Home</b> with Continue watching, Recently watched and your favourite channels</li>
+            <li><b>Instant start</b> – your lists open straight away while the newest version loads in the background</li>
+            <li>Live TV with a preview, what's on now and what's next</li>
+            <li>Start on the Home screen or on your last channel – your choice</li>
+          </ul>
+        </div>
+        <div class="media"><img src="img/tv-home.webp" width="1280" height="720" loading="lazy" alt="Home screen on a TV: Continue watching with progress bars, Recently watched channels and favourite channels"></div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <h2>A TV guide you can read from the sofa</h2>
+          <p class="sub">Channels in rows, time across and a line showing the current time – from your provider's Xtream EPG or the XMLTV address in your playlist (.xml.gz too).</p>
+          <ul class="ticks">
+            <li>Up to 24 hours ahead, with the description of every program</li>
+            <li>Jump to <i>Now</i>, filter by favourites or category, search</li>
+            <li>Open a channel straight from the guide, or catch up on a program that has ended when your source keeps an archive</li>
+            <li>Program reminders and your own XMLTV guide with time correction in Premium</li>
+          </ul>
+        </div>
+        <div class="media"><img src="img/tv-guide.webp" width="1280" height="720" loading="lazy" alt="TV guide on a TV: the current program on top, channel rows with programs and a line for the current time"></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Premium</span>
+          <h2>Movies and series, picked up where you left off</h2>
+          <p class="sub">Your Xtream movies and series with posters, ratings and descriptions, sorted the way you like.</p>
+          <ul class="ticks">
+            <li>Resume from where you stopped and go on to the next episode</li>
+            <li><i>Recently watched</i> next to the categories</li>
+            <li><i>Continue watching</i> on the Google TV home screen</li>
+            <li>A check for any movie or episode that won't play</li>
+          </ul>
+        </div>
+        <div class="media"><img src="img/tv-movies.webp" width="1280" height="720" loading="lazy" alt="Movies on a TV: categories with Recently watched on the left and a grid of posters with ratings"></div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <span class="tag">Premium</span>
+          <h2>Multiview: four channels at once</h2>
+          <p class="sub">Keep an eye on up to four channels on your TV or tablet and choose which one you hear. Press OK to go full screen with the window you picked.</p>
+          <p class="small">Each window uses a separate connection to your provider – Surf IPTV shows how many you need, so you can check your provider's connection limit first.</p>
+        </div>
+        <div class="media"><img src="img/tv-multiview.webp" width="1280" height="720" loading="lazy" alt="Multiview on a TV: four channels in a two-by-two grid, the first one with sound"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="phone">
+    <div class="wrap">
+      <div class="center">
+        <h2>One app, two screens</h2>
+        <p class="sub">Remote control on your TV, touch controls on your phone – with the same playlists, guide and Premium on both.</p>
+      </div>
+      <div class="phones">
+        <img src="img/phone-live.webp" width="540" height="960" loading="lazy" alt="Live TV on a phone: video on top, the current program and the channel list below">
+        <img src="img/phone-guide.webp" width="540" height="960" loading="lazy" alt="TV guide on a phone with channels in rows and a line for the current time">
+        <img src="img/phone-movie.webp" width="540" height="960" loading="lazy" alt="Movie page on a phone with Resume, From the beginning and Check the movie">
+      </div>
       <div class="grid">
-        <div class="card"><h3>M3U and Xtream Codes API</h3><p>Paste a playlist link – no login needed – or enter the Xtream details from your service.</p></div>
-        <div class="card"><h3>Your channels, your way</h3><p>Put channels and categories in your own order, rename them, hide the ones you never watch and search across everything. Favourites groups like Kids or News come with Premium.</p></div>
-        <div class="card"><h3>TV guide</h3><p>A real program grid across your channels, up to 24 hours ahead, from Xtream EPG or XMLTV (.xml.gz too).</p></div>
-        <div class="card"><h3>All your playlists</h3><p>Name your providers and M3U playlists and switch with one tap – each keeps its own favourites and history. The first playlist is free, more come with Premium.</p></div>
-        <div class="card"><h3>Built-in self-check</h3><p>Like a car diagnostic scanner: it tests your connection, server, account and a stream sample, and explains every problem with a fault code and clear tips.</p></div>
-        <div class="card"><h3>Smooth playback</h3><p>HLS, DASH and MPEG-TS on Media3 / ExoPlayer, with audio and subtitle choice. If a channel stops working, Surf IPTV switches to the same channel in another quality from your playlist.</p></div>
-        <div class="card"><h3>Parental control</h3><p>A PIN locks adult and chosen categories – they also vanish from search and favourites – and protects your playlists and settings.</p></div>
-        <div class="card"><h3>Made for touch</h3><p>Swipe to change channels, double-tap to skip, slide at the edges for brightness and volume – and keep watching in picture-in-picture.</p></div>
-        <div class="card"><h3>Made for the remote</h3><p>On Google TV and Android TV every screen works with the D-pad. Add a playlist by scanning a QR code with your phone – no typing with the remote.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="guide">
-    <div class="wrap two flip">
-      <img class="framed portrait" src="img/phone-guide.webp" width="540" height="960" loading="lazy" alt="TV guide on a phone: channels in rows, programs on a timeline and the selected program's description">
-      <div>
-        <h2>A TV guide that feels like TV</h2>
-        <p class="sub">See what's on across all your channels at a glance, on the phone and on the big screen.</p>
-        <ul class="ticks">
-          <li>Channels in rows, time across, with a line showing the current time</li>
-          <li>Up to 24 hours ahead, with the description of every program</li>
-          <li>On TV the remote keeps the time as you move between channels</li>
-          <li>Open a channel straight from the guide, or catch up on a program that has ended when your source keeps an archive</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="stream">
-    <div class="wrap two">
-      <div>
-        <h2>See what your stream is doing</h2>
-        <p class="sub">Press ⋯ while watching to open the options. Stream status updates every second and shows whether a problem comes from your connection or from the source.</p>
-        <ul class="ticks">
-          <li>Resolution, frame rate and video codec</li>
-          <li>How long the channel took to start, in seconds</li>
-          <li>Audio format and buffer ahead, in seconds</li>
-          <li>Download speed next to the stream's own bitrate</li>
-          <li>Buffering interruptions and dropped frames</li>
-        </ul>
-        <p class="note">Buffer size, picture fit and stream format (TS or HLS) can be changed right there, without leaving the channel.</p>
-      </div>
-      <img class="framed" src="img/tv-stream-info.webp" width="1280" height="720" loading="lazy" alt="Surf IPTV on a TV: player options with stream status – resolution, buffer, download speed and dropped frames">
-    </div>
-  </section>
-
-  <section id="settings">
-    <div class="wrap two flip">
-      <img class="framed" src="img/tv-settings.webp" width="1280" height="720" loading="lazy" alt="Surf IPTV settings on a TV: channel format, buffer size, picture fit and auto frame rate">
-      <div>
-        <h2>Settings that matter</h2>
-        <p class="sub">Tune playback to your connection and your TV, and keep only the lists you actually watch.</p>
-        <ul class="ticks">
-          <li>Stream format (TS or HLS) and buffer size</li>
-          <li>Picture: fit, fill or stretch</li>
-          <li>Start with the last channel and choose what the arrow keys do</li>
-          <li>Hide categories you never watch</li>
-          <li>Light, dark or automatic theme and picture-in-picture on phones</li>
-        </ul>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>Your phone as a remote</h3><p>Control Surf IPTV on your TV from your phone, and type searches on the phone keyboard instead of the remote.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v.01M14 21h7v-4"/></svg></div><h3>Add a playlist with a QR code</h3><p>Scan the code on your TV and paste the playlist link on your phone – no typing with the remote.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11l5.4.9a2 2 0 0 1 1.6 2.3l-.8 4.5A2 2 0 0 1 15.2 20H10l-4.4-4.6a1.5 1.5 0 0 1 2.2-2z"/></svg></div><h3>Made for touch</h3><p>Swipe between channels, double-tap to skip, slide at the edges for brightness and volume, and keep watching in picture-in-picture.</p></div>
       </div>
     </div>
   </section>
 
   <section id="selfcheck">
-    <div class="wrap two">
-      <div>
-        <h2>A diagnostic scanner built in</h2>
-        <p class="sub">When something doesn't play, Surf IPTV tells you why. Like a car's diagnostic scanner, every problem gets a short fault code, its likely causes and clear tips on what to do.</p>
-        <ul class="ticks">
-          <li>One tap checks the internet, server name (DNS), connection, account, device clock, lists, TV guide and a sample of a real stream</li>
-          <li>Measures how fast the stream starts and how quickly data arrives</li>
-          <li>Fault codes on the player's error screen, with a <i>Why?</i> button</li>
-          <li>The playback log notes each problem with its code and a tip</li>
-          <li>Share the report with your provider – your password is never included</li>
-        </ul>
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <h2>When something doesn't play, you'll know why</h2>
+          <p class="sub">Like a car's diagnostic scanner, the built-in self-check gives every problem a short fault code, its likely causes and clear tips on what to do.</p>
+          <ul class="ticks">
+            <li>One tap checks the internet, server, account, lists, TV guide, decoders and a sample of a real stream</li>
+            <li>Fault codes on the player's error screen and in the playback log</li>
+            <li>Live stream info: resolution, frame rate, codec, bitrate and buffer</li>
+            <li>Share the report with your provider – your password is never included</li>
+          </ul>
+        </div>
+        <div class="media"><img src="img/tv-self-check.webp" width="1280" height="720" loading="lazy" alt="Diagnostics on a TV: a list of checks with one warning and the fault code for a slow connection to the server"></div>
       </div>
-      <img class="framed portrait" src="img/phone-selfcheck.webp" width="540" height="960" loading="lazy" alt="Self-check on a phone: a fault code for a connection limit and a warning about weak Wi-Fi, each with possible causes and what to do">
+    </div>
+  </section>
+
+  <section class="alt" id="free">
+    <div class="wrap">
+      <span class="tag free">Free</span>
+      <h2>Live TV from your sources, free</h2>
+      <p class="sub">Everything you need to watch the streams you already have, with no ads of any kind.</p>
+      <div class="grid">
+        <div class="card"><h3>M3U and Xtream Codes API</h3><p>M3U / M3U Plus playlists from a link or a file – no login needed – or the Xtream details from your service.</p></div>
+        <div class="card"><h3>Categories, favourites, search</h3><p>Browse by category, keep your favourite channels at hand and search across everything, with recently watched channels on Home.</p></div>
+        <div class="card"><h3>A cleaner list</h3><p>Surf IPTV checks your channels in the background and marks or hides the ones that don't work.</p></div>
+        <div class="card"><h3>Sound that just works</h3><p>AC-3 and E-AC-3 audio decoded by the app when your device can't play it, and 5.1 to stereo for TV speakers.</p></div>
+        <div class="card"><h3>Smooth playback</h3><p>HLS, DASH and MPEG-TS on Media3 / ExoPlayer, with audio track and subtitle choice and a sleep timer.</p></div>
+        <div class="card"><h3>Parental control</h3><p>A PIN locks or hides categories of live TV, movies and series, and protects your playlists and settings.</p></div>
+      </div>
     </div>
   </section>
 
   <section id="premium" class="premium">
     <div class="wrap">
-      <div>
-        <h2>Premium</h2>
-        <p class="sub">Try everything for 3 days after installing, then choose <span class="price">a yearly plan or a single Lifetime payment</span>. The yearly plan renews automatically until you cancel it in Google Play.</p>
-        <ul>
-          <li>Movies and series from your Xtream source, with posters, resume and next episode</li>
-          <li>Catch-up: start a show over or watch recent programs, when your source has an archive</li>
-          <li>Multiple playlists and accounts, each with its own favourites – switch with one tap</li>
-          <li>Favourites groups: your own channel sets like Kids, News or Music</li>
-          <li>Auto frame rate on TV (50 / 24 Hz) for smooth motion</li>
-          <li>Backup and restore of your playlists, favourites and settings</li>
-          <li>New Premium features in future updates at no extra cost</li>
-        </ul>
+      <div class="feature">
+        <div>
+          <span class="tag">Premium</span>
+          <h2>Everything, for a year or for life</h2>
+          <p class="sub">Try every Premium feature free for 7 days after installing, then choose a yearly plan or a single Lifetime payment. The yearly plan renews automatically until you cancel it in Google Play.</p>
+        </div>
+        <div class="media"><img src="img/tv-series.webp" width="1280" height="720" loading="lazy" alt="Series page on a TV: poster, seasons and a list of episodes"></div>
       </div>
-      <img src="img/tv-movie.webp" width="1280" height="720" alt="Surf IPTV on a TV: movie details page with poster and description">
+      <ul class="ticks cols" style="margin-top:40px">
+        <li>Movies and series with resume, next episode and Recently watched</li>
+        <li>Pause and rewind live TV – the stream is kept on your device</li>
+        <li>Catch-up: start a show over or watch recent programs, when your source has an archive</li>
+        <li>Multiview: up to four channels at once on TV and tablets</li>
+        <li>Smart quality: switches to another version of the same channel from your playlist when it stutters</li>
+        <li>Multiple playlists and accounts</li>
+        <li>Your own channel order, names and hidden channels and categories</li>
+        <li>Your own XMLTV guide from any address, with time correction</li>
+        <li>Household profiles with their own favourites, history and parental locks</li>
+        <li>Program reminders from the TV guide</li>
+        <li>Auto frame rate on TV; touch gestures and picture-in-picture on phones</li>
+        <li>Backup and restore of your playlists and settings</li>
+        <li>New Premium features in future updates at no extra cost</li>
+      </ul>
     </div>
   </section>
 
@@ -157,11 +200,16 @@
       <h2>Screenshots</h2>
       <p class="sub">All channels, programs and posters shown here are made up for the screenshots.</p>
       <div class="gallery">
-        <img src="img/phone-channels.webp" width="540" height="960" loading="lazy" alt="Channel list with the current program">
-        <img src="img/phone-watching.webp" width="540" height="960" loading="lazy" alt="Watching a channel with the program guide below">
-        <img src="img/phone-series.webp" width="540" height="960" loading="lazy" alt="Series page with seasons and episodes">
-        <img src="img/phone-settings.webp" width="540" height="960" loading="lazy" alt="Settings: playlist, Premium and playback">
-        <img src="img/phone-add.webp" width="540" height="960" loading="lazy" alt="Adding an M3U playlist with an optional XMLTV guide">
+        <img src="img/phone-home.webp" width="540" height="960" loading="lazy" alt="Home on a phone">
+        <img src="img/phone-movies.webp" width="540" height="960" loading="lazy" alt="Movies on a phone with Recently watched and categories">
+        <img src="img/phone-series.webp" width="540" height="960" loading="lazy" alt="Series page on a phone with seasons and episodes">
+        <img src="img/phone-self-check.webp" width="540" height="960" loading="lazy" alt="Self-check on a phone with a warning and a fault code">
+        <img src="img/phone-settings.webp" width="540" height="960" loading="lazy" alt="Playback settings on a phone">
+      </div>
+      <div class="gallery tv">
+        <img src="img/tv-fullscreen.webp" width="1280" height="720" loading="lazy" alt="Full screen on a TV with the channel bar">
+        <img src="img/tv-stream-info.webp" width="1280" height="720" loading="lazy" alt="Channel options on a TV with live stream info">
+        <img src="img/tv-movie.webp" width="1280" height="720" loading="lazy" alt="Movie page on a TV">
       </div>
     </div>
   </section>
