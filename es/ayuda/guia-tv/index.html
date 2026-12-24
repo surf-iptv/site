@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Tu lista IPTV no muestra la guía (EPG)? Revisa 5 cosas – Surf IPTV</title>
+<meta name="description" content="¿Tu reproductor IPTV no muestra la guía de programas, las horas no coinciden o un canal está vacío? Cinco comprobaciones: dirección XMLTV, tvg-id, zona horaria y más.">
+<meta name="theme-color" content="#0b1318">
+<link rel="canonical" href="https://surf-iptv.com/es/ayuda/guia-tv/">
+<link rel="alternate" hreflang="en" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="alternate" hreflang="pl" href="https://surf-iptv.com/pl/pomoc/program-tv/">
+<link rel="alternate" hreflang="de" href="https://surf-iptv.com/de/hilfe/tv-programm/">
+<link rel="alternate" hreflang="es" href="https://surf-iptv.com/es/ayuda/guia-tv/">
+<link rel="alternate" hreflang="pt-BR" href="https://surf-iptv.com/pt/ajuda/guia-tv/">
+<link rel="alternate" hreflang="x-default" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="icon" href="../../../img/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://surf-iptv.com/es/ayuda/guia-tv/">
+<meta property="og:title" content="¿Tu lista IPTV no muestra la guía (EPG)? Revisa 5 cosas – Surf IPTV">
+<meta property="og:description" content="¿Tu reproductor IPTV no muestra la guía de programas, las horas no coinciden o un canal está vacío? Cinco comprobaciones: dirección XMLTV, tvg-id, zona horaria y más.">
+<meta property="og:image" content="https://surf-iptv.com/img/og.jpg">
+<link rel="stylesheet" href="../../../surf.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="Surf IPTV: inicio">
+      <svg viewBox="2 5 28 22" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 18.5C7.5 13 11.5 10.5 16 12.5S23.5 12 28 8.5" stroke="#14b8a6" stroke-width="2.8"/><path d="M4 23.5C8 19 12 17 16.5 18.8S24 18.5 28 15" stroke="#b4fff1" stroke-width="2.2"/><circle cx="24.5" cy="9" r="2" fill="#f59e0b"/></svg>
+      <b>Surf <span>IPTV</span></b>
+    </a>
+    <nav>
+      <a class="opt" href="../../../#features">Funciones</a>
+      <a class="opt" href="../../../#premium">Premium</a>
+      <a href="../../../privacy/">Privacidad</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+<p class="langs"><a href="../../../help/tv-guide/" hreflang="en" lang="en">English</a> · <a href="../../../pl/pomoc/program-tv/" hreflang="pl" lang="pl">Polski</a> · <a href="../../../de/hilfe/tv-programm/" hreflang="de" lang="de">Deutsch</a> · <span aria-current="page">Español</span> · <a href="../../../pt/ajuda/guia-tv/" hreflang="pt-BR" lang="pt-BR">Português</a></p>
+<h1>¿No aparece la guía de programas? Revisa 5&nbsp;cosas</h1>
+<p class="lead">Los canales funcionan, pero la guía dice «sin información», las horas no coinciden o un canal está vacío. Casi siempre es una de estas cinco causas. La lista sirve para cualquier reproductor que lea XMLTV.</p>
+<h2>De dónde saca la guía el reproductor</h2>
+<p>Una lista solo contiene nombres de canales y direcciones de streams. La guía llega por separado, de una de estas dos formas:</p>
+<ul><li><b>Cuenta Xtream:</b> el reproductor suele pedir la guía al mismo servidor, así que no tienes que escribir nada.</li>
+<li><b>Lista M3U:</b> la guía es un archivo XMLTV aparte. Su dirección termina en <code>.xml</code> o <code>.xml.gz</code> y suele estar en la primera línea de la lista.</li></ul>
+<h2>1. ¿La lista tiene una dirección de guía?</h2>
+<p>Abre la lista en un editor de texto y mira la primera línea. Busca <code>url-tvg</code> o <code>x-tvg-url</code>:</p>
+<pre><code>#EXTM3U url-tvg="https://example.com/guide.xml.gz"
+#EXTINF:-1 tvg-id="demo.one" tvg-name="Demo One",Demo One HD
+https://example.com/live/1.m3u8</code></pre>
+<p>Si no está, pide la dirección XMLTV al servicio que te dio la lista. Ningún reproductor puede mostrar una guía si no tiene de dónde sacarla.</p>
+<h2>2. ¿Funciona la dirección?</h2>
+<p>Abre la dirección de la guía en un navegador, en la misma red. Si se descarga un archivo o ves texto XML, funciona. El error 404 indica que la dirección es incorrecta o antigua. Si no carga nada, prueba en otra red: puede que la bloquee el router o un filtro del operador.</p>
+<p>El archivo de la guía puede ocupar decenas de megabytes, así que la primera carga a veces tarda. Si puedes elegir, usa la dirección <code>.gz</code>: es la misma guía, pero comprimida.</p>
+<h2>3. ¿Solo hay un canal vacío?</h2>
+<p>Entonces el archivo funciona, pero el reproductor no consigue asociar ese canal. El <code>tvg-id</code> de la lista debería ser igual al <code>id</code> del canal en la guía:</p>
+<pre><code>&lt;channel id="demo.one"&gt;
+  &lt;display-name&gt;Demo One&lt;/display-name&gt;
+&lt;/channel&gt;</code></pre>
+<p>Compara los dos, también las mayúsculas y los puntos. Si el canal no está en la guía, solo puede añadirlo el autor del archivo.</p>
+<h2>4. ¿Las horas están desplazadas?</h2>
+<p>Primero comprueba el reloj y la zona horaria del televisor o del móvil y activa la hora automática. Si están bien, el desfase está en la propia guía. Suele notarse con el cambio de hora de primavera y otoño. Ajusta la corrección de hora del reproductor y compárala con un programa que se esté emitiendo ahora.</p>
+<h2>5. ¿La guía está anticuada?</h2>
+<p>Actualiza la lista y la guía en la aplicación. Si siguen apareciendo los programas de ayer, el archivo no se ha actualizado en el servidor. Muchas guías solo cubren el día siguiente o unos pocos días, así que es normal que la próxima semana esté vacía.</p>
+<h2>Cómo te ayuda Surf IPTV</h2>
+<ul class="ticks"><li>Lee la guía de la cuenta Xtream o de la dirección de tu lista, también <code>.xml.gz</code>: gratis</li>
+<li>Asocia los canales por <code>tvg-id</code> y también por nombre, para que una pequeña diferencia no tenga que dejar un canal vacío</li>
+<li>El autodiagnóstico integrado revisa la guía y el reloj del dispositivo y te dice qué falla: gratis</li>
+<li>Tus propias direcciones XMLTV y corrección de hora en pasos de 30 minutos: Premium</li></ul>
+<img class="shot" src="../../../img/tv-guide.webp" width="1280" height="720" loading="lazy" alt="Guía de TV en Surf IPTV: canales en filas, programas y una línea con la hora actual">
+<p class="notice in"><b>Surf IPTV no contiene canales, listas ni direcciones de guías.</b> Es solo un reproductor. Tú añades tus propias fuentes y eres responsable de tener derecho a verlas.</p>
+<p>¿Sigue sin funcionar? Escribe a <a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a>. No envíes tu contraseña ni la dirección completa de tu lista. <a href="../../../">Más sobre Surf IPTV</a> (en inglés)</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Surf IPTV</span>
+    <span><a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a> · <a href="../../../privacy/">Política de privacidad</a></span>
+  </div>
+</footer>
+</body>
+</html>

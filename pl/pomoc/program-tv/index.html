@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brak programu TV (EPG) w IPTV? Sprawdź 5 rzeczy – Surf IPTV</title>
+<meta name="description" content="Odtwarzacz IPTV nie pokazuje programu, godziny się nie zgadzają albo jeden kanał jest pusty? Pięć rzeczy do sprawdzenia: adres XMLTV, tvg-id, strefa czasowa i inne.">
+<meta name="theme-color" content="#0b1318">
+<link rel="canonical" href="https://surf-iptv.com/pl/pomoc/program-tv/">
+<link rel="alternate" hreflang="en" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="alternate" hreflang="pl" href="https://surf-iptv.com/pl/pomoc/program-tv/">
+<link rel="alternate" hreflang="de" href="https://surf-iptv.com/de/hilfe/tv-programm/">
+<link rel="alternate" hreflang="es" href="https://surf-iptv.com/es/ayuda/guia-tv/">
+<link rel="alternate" hreflang="pt-BR" href="https://surf-iptv.com/pt/ajuda/guia-tv/">
+<link rel="alternate" hreflang="x-default" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="icon" href="../../../img/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://surf-iptv.com/pl/pomoc/program-tv/">
+<meta property="og:title" content="Brak programu TV (EPG) w IPTV? Sprawdź 5 rzeczy – Surf IPTV">
+<meta property="og:description" content="Odtwarzacz IPTV nie pokazuje programu, godziny się nie zgadzają albo jeden kanał jest pusty? Pięć rzeczy do sprawdzenia: adres XMLTV, tvg-id, strefa czasowa i inne.">
+<meta property="og:image" content="https://surf-iptv.com/img/og.jpg">
+<link rel="stylesheet" href="../../../surf.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="Surf IPTV – strona główna">
+      <svg viewBox="2 5 28 22" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 18.5C7.5 13 11.5 10.5 16 12.5S23.5 12 28 8.5" stroke="#14b8a6" stroke-width="2.8"/><path d="M4 23.5C8 19 12 17 16.5 18.8S24 18.5 28 15" stroke="#b4fff1" stroke-width="2.2"/><circle cx="24.5" cy="9" r="2" fill="#f59e0b"/></svg>
+      <b>Surf <span>IPTV</span></b>
+    </a>
+    <nav>
+      <a class="opt" href="../../../#features">Funkcje</a>
+      <a class="opt" href="../../../#premium">Premium</a>
+      <a href="../../../privacy/">Prywatność</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+<p class="langs"><a href="../../../help/tv-guide/" hreflang="en" lang="en">English</a> · <span aria-current="page">Polski</span> · <a href="../../../de/hilfe/tv-programm/" hreflang="de" lang="de">Deutsch</a> · <a href="../../../es/ayuda/guia-tv/" hreflang="es" lang="es">Español</a> · <a href="../../../pt/ajuda/guia-tv/" hreflang="pt-BR" lang="pt-BR">Português</a></p>
+<h1>Brak programu TV? Sprawdź 5&nbsp;rzeczy</h1>
+<p class="lead">Kanały grają, ale w programie jest „brak informacji”, godziny się nie zgadzają albo jeden kanał jest pusty. Przyczyną jest zwykle jedna z tych pięciu rzeczy. Ta lista pasuje do każdego odtwarzacza, który czyta XMLTV.</p>
+<h2>Skąd odtwarzacz bierze program</h2>
+<p>Lista zawiera tylko nazwy kanałów i adresy strumieni. Program przychodzi osobno, na jeden z dwóch sposobów:</p>
+<ul><li><b>Konto Xtream:</b> odtwarzacz zwykle sam pyta o program ten sam serwer, więc nic nie trzeba wpisywać.</li>
+<li><b>Lista M3U:</b> program jest w osobnym pliku XMLTV. Jego adres kończy się na <code>.xml</code> albo <code>.xml.gz</code> i często jest w pierwszej linii listy.</li></ul>
+<h2>1. Czy lista w ogóle ma adres programu?</h2>
+<p>Otwórz listę w edytorze tekstu i spójrz na pierwszą linię. Szukaj <code>url-tvg</code> albo <code>x-tvg-url</code>:</p>
+<pre><code>#EXTM3U url-tvg="https://example.com/guide.xml.gz"
+#EXTINF:-1 tvg-id="demo.one" tvg-name="Demo One",Demo One HD
+https://example.com/live/1.m3u8</code></pre>
+<p>Jeśli go nie ma, zapytaj o adres XMLTV usługę, od której masz listę. Żaden odtwarzacz nie pokaże programu, jeśli nie ma skąd go wziąć.</p>
+<h2>2. Czy ten adres działa?</h2>
+<p>Otwórz adres programu w przeglądarce, w tej samej sieci. Pobieranie pliku albo strona z tekstem XML oznacza, że działa. Błąd 404 to zły lub stary adres. Jeśli nic się nie wczytuje, spróbuj w innej sieci, bo adres może blokować router albo filtr operatora.</p>
+<p>Plik z programem może mieć kilkadziesiąt megabajtów, więc pierwsze wczytanie czasem trwa. Jeśli masz wybór, użyj adresu <code>.gz</code> – to ten sam program, tylko spakowany.</p>
+<h2>3. Czy pusty jest tylko jeden kanał?</h2>
+<p>Wtedy plik działa, ale odtwarzacz nie umie dopasować tego kanału. Wartość <code>tvg-id</code> z listy powinna być taka sama jak <code>id</code> kanału w programie:</p>
+<pre><code>&lt;channel id="demo.one"&gt;
+  &lt;display-name&gt;Demo One&lt;/display-name&gt;
+&lt;/channel&gt;</code></pre>
+<p>Porównaj oba wpisy, także wielkie litery i kropki. Jeśli kanału w programie nie ma, może go dodać tylko autor tego pliku.</p>
+<h2>4. Czy godziny są przesunięte?</h2>
+<p>Najpierw sprawdź zegar i strefę czasową w telewizorze lub telefonie i włącz automatyczną godzinę. Jeśli są dobre, złe przesunięcie ma sam program. Często wychodzi to przy zmianie czasu wiosną i jesienią. Ustaw w odtwarzaczu korektę godzin i porównaj ją z audycją, która właśnie trwa.</p>
+<h2>5. Czy program jest nieaktualny?</h2>
+<p>Odśwież w aplikacji listę i program. Jeśli nadal widać wczorajsze audycje, plik nie został zaktualizowany na serwerze. Wiele programów obejmuje tylko następny dzień albo kilka dni, więc pusty przyszły tydzień jest normalny.</p>
+<h2>Jak pomaga Surf IPTV</h2>
+<ul class="ticks"><li>Bierze program z konta Xtream albo z adresu w liście, także <code>.xml.gz</code> – za darmo</li>
+<li>Dopasowuje kanały po <code>tvg-id</code>, a także po nazwie, więc drobna różnica nie musi zostawić pustego kanału</li>
+<li>Wbudowana autodiagnoza sprawdza program i zegar urządzenia i mówi, co jest nie tak – za darmo</li>
+<li>Własne adresy XMLTV i korekta godzin co 30 minut – w Premium</li></ul>
+<img class="shot" src="../../../img/tv-guide.webp" width="1280" height="720" loading="lazy" alt="Przewodnik TV w Surf IPTV: kanały w wierszach, audycje i linia bieżącej godziny">
+<p class="notice in"><b>Surf IPTV nie zawiera kanałów, list ani adresów programu.</b> To tylko odtwarzacz. Dodajesz własne źródła i odpowiadasz za to, że masz prawo je oglądać.</p>
+<p>Dalej nie działa? Napisz na <a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a>. Nie wysyłaj hasła ani pełnego adresu listy. <a href="../../../">Więcej o Surf IPTV</a> (strona po angielsku)</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Surf IPTV</span>
+    <span><a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a> · <a href="../../../privacy/">Polityka prywatności</a></span>
+  </div>
+</footer>
+</body>
+</html>

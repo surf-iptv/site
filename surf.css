@@ -103,6 +103,13 @@ footer a{color:var(--muted)}
 .doc h3{font-size:19px;margin:36px 0 8px}
 .doc p,.doc li{color:var(--soft)}
 .doc code{background:var(--card-high);border-radius:5px;padding:1px 6px;font-size:.92em}
+/* poradniki */
+.doc pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.55}
+.doc pre code{background:none;padding:0;font-size:inherit}
+.doc .shot{border-radius:var(--radius);border:1px solid var(--line-strong);margin:28px 0}
+.doc .notice.in{margin:28px 0}
+.doc .langs{font-size:15px;color:var(--muted);margin:0 0 22px}
+.doc .langs span{color:var(--ink);font-weight:600}
 .doc table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
 .doc th,.doc td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:10px 8px}
 .doc th{color:var(--ink)}
