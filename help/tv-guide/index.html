@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV guide (EPG) not showing? 5 things to check – Surf IPTV</title>
+<meta name="description" content="No program guide in your IPTV player, wrong times or one empty channel? Five checks, from the XMLTV address and tvg-id to the time zone.">
+<meta name="theme-color" content="#0b1318">
+<link rel="canonical" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="alternate" hreflang="en" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="alternate" hreflang="pl" href="https://surf-iptv.com/pl/pomoc/program-tv/">
+<link rel="alternate" hreflang="de" href="https://surf-iptv.com/de/hilfe/tv-programm/">
+<link rel="alternate" hreflang="es" href="https://surf-iptv.com/es/ayuda/guia-tv/">
+<link rel="alternate" hreflang="pt-BR" href="https://surf-iptv.com/pt/ajuda/guia-tv/">
+<link rel="alternate" hreflang="x-default" href="https://surf-iptv.com/help/tv-guide/">
+<link rel="icon" href="../../img/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://surf-iptv.com/help/tv-guide/">
+<meta property="og:title" content="TV guide (EPG) not showing? 5 things to check – Surf IPTV">
+<meta property="og:description" content="No program guide in your IPTV player, wrong times or one empty channel? Five checks, from the XMLTV address and tvg-id to the time zone.">
+<meta property="og:image" content="https://surf-iptv.com/img/og.jpg">
+<link rel="stylesheet" href="../../surf.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../../" aria-label="Surf IPTV home">
+      <svg viewBox="2 5 28 22" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 18.5C7.5 13 11.5 10.5 16 12.5S23.5 12 28 8.5" stroke="#14b8a6" stroke-width="2.8"/><path d="M4 23.5C8 19 12 17 16.5 18.8S24 18.5 28 15" stroke="#b4fff1" stroke-width="2.2"/><circle cx="24.5" cy="9" r="2" fill="#f59e0b"/></svg>
+      <b>Surf <span>IPTV</span></b>
+    </a>
+    <nav>
+      <a class="opt" href="../../#features">Features</a>
+      <a class="opt" href="../../#premium">Premium</a>
+      <a href="../../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+<p class="langs"><span aria-current="page">English</span> · <a href="../../pl/pomoc/program-tv/" hreflang="pl" lang="pl">Polski</a> · <a href="../../de/hilfe/tv-programm/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/ayuda/guia-tv/" hreflang="es" lang="es">Español</a> · <a href="../../pt/ajuda/guia-tv/" hreflang="pt-BR" lang="pt-BR">Português</a></p>
+<h1>TV guide not showing? 5&nbsp;things to&nbsp;check</h1>
+<p class="lead">The channels play, but the guide says “no information”, shows the wrong times or skips one channel. The cause is usually one of these five. The list works for any player that reads XMLTV.</p>
+<h2>How a TV guide reaches your player</h2>
+<p>A playlist holds only channel names and stream addresses. The program comes separately, in one of two ways:</p>
+<ul><li><b>Xtream account:</b> the player usually asks the same server for the guide, so there is nothing to type in.</li>
+<li><b>M3U playlist:</b> the guide is a separate XMLTV file. Its address ends in <code>.xml</code> or <code>.xml.gz</code> and often sits in the first line of the playlist.</li></ul>
+<h2>1. Is there a guide address at all?</h2>
+<p>Open the playlist in a text editor and look at the first line. You are looking for <code>url-tvg</code> or <code>x-tvg-url</code>:</p>
+<pre><code>#EXTM3U url-tvg="https://example.com/guide.xml.gz"
+#EXTINF:-1 tvg-id="demo.one" tvg-name="Demo One",Demo One HD
+https://example.com/live/1.m3u8</code></pre>
+<p>If it is missing, ask the service that gave you the playlist for its XMLTV address. No player can show a program it has no source for.</p>
+<h2>2. Does the address work?</h2>
+<p>Open the guide address in a browser on the same network. A download or a page of XML text means it works. Error 404 means the address is wrong or old. If nothing loads, try another network: a router or operator filter may be blocking it.</p>
+<p>Guide files can be tens of megabytes, so the first load may take a while. If you have a choice, pick the <code>.gz</code> address – it is the same guide, compressed.</p>
+<h2>3. Is only one channel empty?</h2>
+<p>Then the file works, but the player cannot match that channel. The <code>tvg-id</code> in the playlist should be the same as the channel <code>id</code> in the guide:</p>
+<pre><code>&lt;channel id="demo.one"&gt;
+  &lt;display-name&gt;Demo One&lt;/display-name&gt;
+&lt;/channel&gt;</code></pre>
+<p>Compare both, including capital letters and dots. If the guide does not list the channel, only the author of the guide can add it.</p>
+<h2>4. Are the times off by an hour or two?</h2>
+<p>First check the clock and time zone on your TV or phone, and turn on automatic time. If they are right, the guide itself has the wrong offset. This often shows up when the clocks change in spring and autumn. Use the time correction in your player and compare it with a program that is on right now.</p>
+<h2>5. Is the program out of date?</h2>
+<p>Refresh the playlist and the guide in the app. If yesterday’s programs are still there, the file has not been updated on the server. Many guides cover only the next day or a few days, so an empty next week is normal.</p>
+<h2>How Surf IPTV helps</h2>
+<ul class="ticks"><li>Reads the guide from an Xtream account or from the address in your playlist, <code>.xml.gz</code> too – free</li>
+<li>Matches channels by <code>tvg-id</code> and also by name, so a small difference does not have to leave a channel empty</li>
+<li>The built-in self-check looks at the guide and your device’s clock and tells you what is wrong – free</li>
+<li>Your own XMLTV addresses and time correction in 30-minute steps – Premium</li></ul>
+<img class="shot" src="../../img/tv-guide.webp" width="1280" height="720" loading="lazy" alt="TV guide in Surf IPTV: channels in rows with programs and a line for the current time">
+<p class="notice in"><b>Surf IPTV does not contain any channels, playlists or guide addresses.</b> It is a media player only. You add your own sources and you are responsible for having the right to watch them.</p>
+<p>Still stuck? Write to <a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a>. Please do not send your password or your full playlist address. <a href="../../">More about Surf IPTV</a></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Surf IPTV</span>
+    <span><a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a> · <a href="../../privacy/">Privacy policy</a></span>
+  </div>
+</footer>
+</body>
+</html>
