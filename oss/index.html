@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-source software – Surf IPTV</title>
+<meta name="description" content="Open-source components of Surf IPTV and their source code: FFmpeg (LGPL 2.1) audio decoders.">
+<meta name="theme-color" content="#0b1318">
+<link rel="canonical" href="https://surf-iptv.com/oss/">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="stylesheet" href="../surf.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Surf IPTV home">
+      <svg viewBox="2 5 28 22" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 18.5C7.5 13 11.5 10.5 16 12.5S23.5 12 28 8.5" stroke="#14b8a6" stroke-width="2.8"/><path d="M4 23.5C8 19 12 17 16.5 18.8S24 18.5 28 15" stroke="#b4fff1" stroke-width="2.2"/><circle cx="24.5" cy="9" r="2" fill="#f59e0b"/></svg>
+      <b>Surf <span>IPTV</span></b>
+    </a>
+    <nav>
+      <a class="opt" href="../#features">Features</a>
+      <a class="opt" href="../#premium">Premium</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <h1>Open-source software</h1>
+  <p>Surf IPTV for Android uses the open-source components listed below. Their licence texts are also in the app under <i>Settings → Licences</i>.</p>
+
+  <h2>FFmpeg 6.0.1 – GNU LGPL 2.1</h2>
+  <p>Decodes AC-3, E-AC-3, DTS and TrueHD audio on devices that have no decoder of their own. The app contains the libraries <code>libavcodec.so</code>, <code>libavutil.so</code> and <code>libswresample.so</code> as separate files, built from unchanged FFmpeg source code, so you can replace them with your own build.</p>
+  <ul>
+    <li>Source code used for the app: <a href="ffmpeg-n6.0.1.tar.gz">ffmpeg-n6.0.1.tar.gz</a> (14.7 MB)<br>SHA-256: <code>4010ab9f2849a102439b46ee922e21df2534a10bd05ea65d0dffc7bd117026eb</code></li>
+    <li>The same release in the FFmpeg project: <a href="https://github.com/FFmpeg/FFmpeg/tree/n6.0.1">github.com/FFmpeg/FFmpeg, tag n6.0.1</a></li>
+    <li>Licence: <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU Lesser General Public License, version 2.1</a></li>
+  </ul>
+  <p>Build options (Android NDK, API 26):</p>
+  <p><code>--target-os=android --enable-shared --disable-static --enable-pic --enable-small --disable-debug --disable-doc --disable-programs --disable-everything --disable-autodetect --disable-network --disable-avdevice --disable-avformat --disable-swscale --disable-postproc --disable-avfilter --enable-swresample --disable-v4l2-m2m --disable-vulkan --enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=dca --enable-decoder=truehd --enable-decoder=mlp</code></p>
+
+  <h2>Other components</h2>
+  <ul>
+    <li>AndroidX, Jetpack Compose, Media3 (ExoPlayer), Kotlin – Apache License 2.0</li>
+    <li>Google Play Billing Library, Google Play In-App Updates – Google Play SDK terms</li>
+  </ul>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Surf IPTV</span>
+    <span><a href="mailto:contact@surf-iptv.com">contact@surf-iptv.com</a> · <a href="../">Surf IPTV</a></span>
+  </div>
+</footer>
+</body>
+</html>
